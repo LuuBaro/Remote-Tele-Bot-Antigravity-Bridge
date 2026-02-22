@@ -100,3 +100,4 @@ Gửi từ Telegram để điều khiển bot:
 - Script chạy trong **Console** - tab này phải luôn mở
 - Nếu đóng tab hoặc Antigravity, bot sẽ dừng hoạt động
 - Để bot hoạt động 24/7, bạn cần host script trên server (không chạy trong trình duyệt)
+"# Remote-Tele-Bot-Antigravity-Bridge"  
