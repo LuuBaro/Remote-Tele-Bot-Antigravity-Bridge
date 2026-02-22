@@ -2,8 +2,8 @@
 // Copy this code and paste it into the antigravity IDE DevTools
 (function () {
   const CONFIG = {
-    token: "YOUR_TELEGRAM_BOT_TOKEN",
-    chatId: "YOUR_TELEGRAM_CHAT_ID",
+    token: "8506199364:AAEZdCrP0QRMzMgUKGDLF2EJKwwaadCR4zY",
+    chatId: "5858550670",
   };
   let lastUpdateId = 0;
   let isWaitingForAgent = false;
